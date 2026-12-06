@@ -1,0 +1,13 @@
+{
+  "name": "telegrambot",
+  "version": "1.0.0",
+  "description": "",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js"
+  },
+  "dependencies": {
+    "dotenv": "^18.0.9",
+    "node-telegram-bot-api": "^0.61.0"
+  }
+}
